@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard · Daily Expense Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">$</span>
+      <span>Expense Tracker</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Dashboard</a></li>
+      <li><a href="add-expense.html">Add Expense</a></li>
+      <li><a href="expenses.html">Expenses</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <header class="page-head">
+      <h1 class="page-title">Dashboard</h1>
+      <p class="page-subtitle">A quick overview of your spending.</p>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <p class="card-label">Total Spent</p>
+        <div class="card-value" id="totalSpent">$0.00</div>
+      </div>
+      <div class="card">
+        <p class="card-label">This Month</p>
+        <div class="card-value" id="monthSpent">$0.00</div>
+      </div>
+      <div class="card">
+        <p class="card-label">Records</p>
+        <div class="card-value" id="recordCount">0</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h3>Recent Expenses</h3>
+        <a href="expenses.html" class="btn btn-ghost btn-sm">View all</a>
+      </div>
+      <ul id="recentList" class="expense-list"></ul>
+      <div id="emptyState" class="empty-state" style="display:none;">
+        <p>No expenses yet. Start by adding your first one.</p>
+        <a href="add-expense.html" class="btn btn-primary">Add Expense</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
